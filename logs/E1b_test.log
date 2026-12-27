@@ -1,0 +1,24 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798372739.957242    1605 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+`torch_dtype` is deprecated! Use `dtype` instead!
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+test_indicvoices: 160/1679 clips, 1.6 min
+test_indicvoices: 320/1679 clips, 2.8 min
+test_indicvoices: 480/1679 clips, 3.9 min
+test_indicvoices: 640/1679 clips, 4.6 min
+test_indicvoices: 800/1679 clips, 5.4 min
+test_indicvoices: 960/1679 clips, 6.0 min
+test_indicvoices: 1120/1679 clips, 6.5 min
+test_indicvoices: 1280/1679 clips, 7.0 min
+test_indicvoices: 1440/1679 clips, 7.6 min
+test_indicvoices: 1600/1679 clips, 7.9 min
+test_kathbath: 88/1000 clips, 8.4 min
+test_kathbath: 248/1000 clips, 9.0 min
+test_kathbath: 408/1000 clips, 9.5 min
+test_kathbath: 568/1000 clips, 10.0 min
+test_kathbath: 728/1000 clips, 10.5 min
+test_kathbath: 888/1000 clips, 10.9 min
+test_fleurs: 48/417 clips, 11.6 min
+test_fleurs: 208/417 clips, 12.6 min
+test_fleurs: 368/417 clips, 13.3 min
+finished E1b_test.csv: 3096 clips in 13.5 min

@@ -1,0 +1,7 @@
+model,natural: our scoring,natural: Whisper-style,natural: verbatim reference,FLEURS: all,FLEURS: without digits,FLEURS: only digits
+E0,199.68,156.04,200.04,79.17,77.56,87.61
+E1,49.89,34.68,51.09,34.83,33.01,44.42
+E2,31.57,21.44,33.66,34.86,33.19,43.62
+E1b,54.18,38.78,55.43,35.24,33.43,44.78
+E2b,32.2,21.48,34.27,35.51,34.02,43.38
+R1,35.7,27.25,37.42,15.2,14.01,21.48

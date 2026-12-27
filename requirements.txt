@@ -1,0 +1,13 @@
+# Part A (data). These versions were used for the local test run.
+pandas==2.3.3
+pyarrow==21.0.0
+huggingface_hub==0.36.2
+scipy==1.13.1
+soundfile==0.13.1
+transformers==4.57.6
+numpy
+matplotlib
+peft==0.17.1
+accelerate==1.10.1
+jiwer==4.0.0
+torch   # the exact version used is saved in results/summary.json

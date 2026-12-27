@@ -1,0 +1,9 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798360288.473159      89 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+`torch_dtype` is deprecated! Use `dtype` instead!
+trainable parameters: 3,538,944 of 245,273,856 (1.44%)
+{'loss': 0.8894, 'grad_norm': 0.08602245897054672, 'learning_rate': 0.00075, 'epoch': 25.0}
+{'loss': 0.1119, 'grad_norm': 0.016615809872746468, 'learning_rate': 0.00038235294117647055, 'epoch': 50.0}
+{'loss': 0.0961, 'grad_norm': 0.01115710474550724, 'learning_rate': 1.4705882352941177e-05, 'epoch': 75.0}
+{'train_runtime': 177.727, 'train_samples_per_second': 6.752, 'train_steps_per_second': 0.422, 'train_loss': 0.3658038075764974, 'epoch': 75.0}
+finished overfit best dev WER None

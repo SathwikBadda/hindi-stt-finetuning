@@ -1,0 +1,252 @@
+python 3.13.16 | pandas 2.3.3 | pyarrow 23.0.1
+{
+ "mode": "full",
+ "seed": 42,
+ "indicvoices_rev": "c96f9088f138cf89d419da7e8e643e1f05c00a87",
+ "kathbath_rev": "5b9e92849222026d9141acba4e8434fe816396bf",
+ "fleurs_rev": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+ "source_stride": 3,
+ "hours_per_arm": 10.0,
+ "max_seconds_per_speaker": 180.0,
+ "dev_clips_per_style": 150,
+ "dev_clips_per_speaker": 2,
+ "min_seconds": 1.0,
+ "max_seconds": 30.0,
+ "min_words_per_second": 0.3,
+ "max_words_per_second": 6.0,
+ "length_bins": [
+  1,
+  3,
+  6,
+  10,
+  15,
+  30.001
+ ],
+ "core_kathbath": 1000,
+ "core_iv_natural": 1500,
+ "sample_rate": 16000,
+ "max_duration_error": 0.1,
+ "silence_dbfs": -75.0,
+ "quiet_dbfs": -55.0,
+ "workers": 4
+}
+prepared dataset attached: True | Hugging Face token found: False
+Writing hindi_asr.py
+normaliser tests passed
+iv_train   152,006 clips   279.5 h
+iv_valid     5,530 clips     8.9 h
+kathbath     3,151 clips     4.8 h
+fleurs         418 clips     1.3 h
+files used: 28 of 82 | 5 s
+tags in transcripts                           {'<unintelligible>': 5648}
+clips with Latin letters outside tags         0
+clips with digits                             0
+'Keywords Spotting' clips / unique texts      4,741 / 88
+clips under 1 second                          20662
+test speakers also in training files          496 of 514
+share with persistent noise                   {'natural': 0.228, 'read': 0.239}
+transcripts where verbatim != normalized      51.1%
+matched hours available per arm: 12.0 | requested: 10.0
+pass: train_read: no speaker shared with dev
+pass: train_read: no speaker shared with IndicVoices test (all 514)
+pass: train_read: no sentence shared with dev
+pass: train_read: no sentence shared with any test set
+pass: train_natural: no speaker shared with dev
+pass: train_natural: no speaker shared with IndicVoices test (all 514)
+pass: train_natural: no sentence shared with dev
+pass: train_natural: no sentence shared with any test set
+pass: dev: no speaker or sentence shared with tests
+pass: training sets share no sentence
+pass: clip IDs are unique
+pass: hours match within 1% (10.00 vs 9.99)
+train_read         3,520 clips   10.00 h  1445bfd4bca6eed5
+train_natural      3,636 clips    9.99 h  938675d6d376f188
+dev                  300 clips    0.76 h  554832ec8632acda
+test_indicvoices   4,440 clips    8.30 h  a821638061659737
+test_kathbath      3,151 clips    4.84 h  094fe97e27b796f5
+test_fleurs          417 clips    1.33 h  d0b7f9b46b7b7e77
+audio tests passed
+using prepared audio
+all prepared files verified
+Part A complete: full
+GPUs: ['Tesla T4', 'Tesla T4'] | torch 2.11.0+cu130
+start  overfit  (GPU 0)
+  overfit: trainable parameters: 3,538,944 of 245,273,856 (1.44%)
+  overfit: trainable parameters: 3,538,944 of 245,273,856 (1.44%)
+  overfit: trainable parameters: 3,538,944 of 245,273,856 (1.44%)
+  overfit: {'loss': 0.8894, 'grad_norm': 0.08602245897054672, 'learning_rate': 0.00075, 'epoch': 25.0}
+done   overfit  in 21.2 min
+overfit loss: 0.889 -> 0.096 | peak GPU memory: 13.854557184
+start  E0_dev  (GPU 0)
+done   E0_dev  in 2.4 min
+E0 (unchanged model) on dev: WER 185.74  CER 128.45
+start  pilot_lr0.0001  (GPU 0)
+start  pilot_lr0.001  (GPU 1)
+  pilot_lr0.0001: trainable parameters: 3,538,944 of 245,273,856 (1.44%)
+  pilot_lr0.001: trainable parameters: 3,538,944 of 245,273,856 (1.44%)
+GPU memory ran out: restarting this stage with batch 8 x 2 and gradient checkpointing
+start  pilot_lr0.0001  (GPU 0)
+start  pilot_lr0.001  (GPU 1)
+  pilot_lr0.0001: {'loss': 0.7114, 'grad_norm': 0.6734946966171265, 'learning_rate': 3.777777777777778e-05, 'epoch': 0.6666666666666666}
+  pilot_lr0.001: {'loss': 0.4957, 'grad_norm': 0.5562591552734375, 'learning_rate': 0.00037777777777777777, 'epoch': 0.6666666666666666}
+  pilot_lr0.0001: The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected b
+  pilot_lr0.001: The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected b
+done   pilot_lr0.001  in 10.8 min
+done   pilot_lr0.0001  in 14.6 min
+chosen learning rate: 0.001 | time so far: 0.81 h
+start  E1  (GPU 0)
+start  E2  (GPU 1)
+  E1: {'loss': 0.524, 'grad_norm': 0.7696503400802612, 'learning_rate': 0.00099, 'epoch': 0.45454545454545453}
+  E2: {'loss': 0.5383, 'grad_norm': 0.5284922122955322, 'learning_rate': 0.00099, 'epoch': 0.43956043956043955}
+  E1: {'loss': 0.2826, 'grad_norm': 0.5234548449516296, 'learning_rate': 0.0008622222222222222, 'epoch': 1.0227272727272727}
+  E2: {'loss': 0.38, 'grad_norm': 0.6297746300697327, 'learning_rate': 0.0008900000000000001, 'epoch': 0.8791208791208791}
+  E1: The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected b
+  E2: The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected b
+  E1: {'loss': 0.2173, 'grad_norm': 0.40159738063812256, 'learning_rate': 0.0007233333333333334, 'epoch': 1.5909090909090908}
+  E2: {'loss': 0.257, 'grad_norm': 0.6838994026184082, 'learning_rate': 0.000751111111111111, 'epoch': 1.4263736263736264}
+  E1: {'loss': 0.1873, 'grad_norm': 0.38027364015579224, 'learning_rate': 0.0006122222222222222, 'epoch': 2.0454545454545454}
+  E2: {'loss': 0.2607, 'grad_norm': 0.49683433771133423, 'learning_rate': 0.0006122222222222222, 'epoch': 1.975824175824176}
+  E1: {'loss': 0.1471, 'grad_norm': 0.3550681173801422, 'learning_rate': 0.0005566666666666667, 'epoch': 2.2727272727272725}
+  E2: {'loss': 0.1876, 'grad_norm': 0.5547784566879272, 'learning_rate': 0.0005566666666666667, 'epoch': 2.1934065934065936}
+  E1: {'loss': 0.137, 'grad_norm': 0.4965682625770569, 'learning_rate': 0.00044555555555555554, 'epoch': 2.7272727272727275}
+  E2: {'loss': 0.1815, 'grad_norm': 0.3879892826080322, 'learning_rate': 0.00047333333333333336, 'epoch': 2.523076923076923}
+  E1: {'loss': 0.1017, 'grad_norm': 0.3740273714065552, 'learning_rate': 0.00033444444444444445, 'epoch': 3.1818181818181817}
+  E2: {'loss': 0.149, 'grad_norm': 0.46307530999183655, 'learning_rate': 0.00033444444444444445, 'epoch': 3.0703296703296705}
+  E1: {'loss': 0.0925, 'grad_norm': 0.4047575891017914, 'learning_rate': 0.0002788888888888889, 'epoch': 3.409090909090909}
+  E2: {'loss': 0.1232, 'grad_norm': 0.4710809588432312, 'learning_rate': 0.0002788888888888889, 'epoch': 3.29010989010989}
+  E1: {'loss': 0.0896, 'grad_norm': 0.3268383741378784, 'learning_rate': 0.0001677777777777778, 'epoch': 3.8636363636363638}
+  E2: {'loss': 0.1304, 'grad_norm': 0.3529375195503235, 'learning_rate': 0.00019555555555555556, 'epoch': 3.61978021978022}
+  E1: {'loss': 0.0601, 'grad_norm': 0.2901800274848938, 'learning_rate': 2.8888888888888888e-05, 'epoch': 4.431818181818182}
+  E2: {'loss': 0.1049, 'grad_norm': 0.27413955330848694, 'learning_rate': 8.444444444444444e-05, 'epoch': 4.057142857142857}
+  E1: {'loss': 0.0563, 'grad_norm': 0.2627182900905609, 'learning_rate': 1.111111111111111e-06, 'epoch': 4.545454545454545}
+  E2: {'loss': 0.0819, 'grad_norm': 0.370034396648407, 'learning_rate': 1.111111111111111e-06, 'epoch': 4.386813186813187}
+done   E1  in 60.1 min
+done   E2  in 61.4 min
+time so far: 1.83 h
+start  E1b  (GPU 0)
+start  E2b  (GPU 1)
+  E1b: {'loss': 0.5173, 'grad_norm': 0.6080566644668579, 'learning_rate': 0.00099, 'epoch': 0.45454545454545453}
+  E2b: {'loss': 0.5297, 'grad_norm': 0.6673516035079956, 'learning_rate': 0.00099, 'epoch': 0.43956043956043955}
+  E1b: {'loss': 0.2956, 'grad_norm': 0.43616703152656555, 'learning_rate': 0.0008622222222222222, 'epoch': 1.0227272727272727}
+  E2b: {'loss': 0.3736, 'grad_norm': 0.7375156283378601, 'learning_rate': 0.0008900000000000001, 'epoch': 0.8791208791208791}
+  E1b: {'eval_loss': 0.4245342016220093, 'eval_wer': 41.95781147000659, 'eval_cer': 17.969191633691352, 'eval_wer_natural': 52.88773523685918, 'eval_wer_read
+  E2b: The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected b
+  E1b: {'loss': 0.2157, 'grad_norm': 0.4142957329750061, 'learning_rate': 0.0007233333333333334, 'epoch': 1.5909090909090908}
+  E2b: {'loss': 0.2885, 'grad_norm': 0.6821377873420715, 'learning_rate': 0.000751111111111111, 'epoch': 1.4263736263736264}
+  E1b: {'loss': 0.1528, 'grad_norm': 0.4695269763469696, 'learning_rate': 0.0005844444444444444, 'epoch': 2.159090909090909}
+  E2b: {'loss': 0.2595, 'grad_norm': 0.4734953045845032, 'learning_rate': 0.00064, 'epoch': 1.865934065934066}
+  E1b: {'eval_loss': 0.3736039102077484, 'eval_wer': 41.381015161502965, 'eval_cer': 19.820520067834934, 'eval_wer_natural': 53.43932511356262, 'eval_wer_rea
+  E2b: {'loss': 0.182, 'grad_norm': 0.39072608947753906, 'learning_rate': 0.0005566666666666667, 'epoch': 2.1934065934065936}
+  E1b: {'loss': 0.145, 'grad_norm': 0.3914436101913452, 'learning_rate': 0.0004177777777777778, 'epoch': 2.840909090909091}
+  E2b: {'loss': 0.1805, 'grad_norm': 0.5612148642539978, 'learning_rate': 0.00047333333333333336, 'epoch': 2.523076923076923}
+  E1b: {'loss': 0.0997, 'grad_norm': 0.3721841275691986, 'learning_rate': 0.0003066666666666667, 'epoch': 3.2954545454545454}
+  E2b: {'loss': 0.1747, 'grad_norm': 0.43987688422203064, 'learning_rate': 0.0003622222222222222, 'epoch': 2.9626373626373628}
+  E1b: {'eval_loss': 0.37618374824523926, 'eval_wer': 39.50230718523402, 'eval_cer': 18.555681175805542, 'eval_wer_natural': 54.18559377027904, 'eval_wer_rea
+  E2b: {'loss': 0.1232, 'grad_norm': 0.3409501016139984, 'learning_rate': 0.0002788888888888889, 'epoch': 3.29010989010989}
+  E1b: {'loss': 0.0878, 'grad_norm': 0.2970837950706482, 'learning_rate': 0.00014000000000000001, 'epoch': 3.9772727272727275}
+  E2b: {'loss': 0.1211, 'grad_norm': 0.38643649220466614, 'learning_rate': 0.00019555555555555556, 'epoch': 3.61978021978022}
+  E1b: {'loss': 0.0645, 'grad_norm': 0.3669208288192749, 'learning_rate': 2.8888888888888888e-05, 'epoch': 4.431818181818182}
+  E2b: {'loss': 0.1089, 'grad_norm': 0.2995593249797821, 'learning_rate': 8.444444444444444e-05, 'epoch': 4.057142857142857}
+done   E1b  in 59.5 min
+  E2b: {'loss': 0.0848, 'grad_norm': 0.2858944237232208, 'learning_rate': 1.111111111111111e-06, 'epoch': 4.386813186813187}
+done   E2b  in 61.8 min
+start  E1_dev  (GPU 0)
+start  E2_dev  (GPU 1)
+done   E2_dev  in 1.7 min
+done   E1_dev  in 1.8 min
+E1: dev WER during training 38.05, after reloading 38.07
+E2: dev WER during training 33.59, after reloading 33.73
+{
+ "time_utc": "2026-12-27 11:22:11",
+ "learning_rate": 0.001,
+ "plan": {
+  "model": "openai/whisper-small",
+  "steps": 1000,
+  "eval_steps": 250,
+  "pilot_lrs": [
+   0.0001,
+   0.001
+  ],
+  "pilot_steps": 150,
+  "pilot_clips_per_style": 1200,
+  "overfit_clips": 16,
+  "overfit_steps": 75,
+  "second_seed": 43,
+  "hours_limit": 11.0,
+  "bootstrap_rounds": 2000
+ },
+ "batch": {
+  "batch": 8,
+  "accumulate": 2,
+  "checkpointing": true
+ },
+ "adapters": {
+  "E1": "bf97588af5431575",
+  "E2": "9ee06b1ed91fa227",
+  "E1b": "c1b8989c56cee26f",
+  "E2b": "69672fd9571fef3d"
+ },
+ "test_clips": {
+  "train_read": "1445bfd4bca6eed5",
+  "train_natural": "938675d6d376f188",
+  "dev": "554832ec8632acda",
+  "test_indicvoices": "a821638061659737",
+  "test_kathbath": "094fe97e27b796f5",
+  "test_fleurs": "d0b7f9b46b7b7e77"
+ },
+ "primary_comparison": "WER(E1) - WER(E2) on IndicVoices natural test clips",
+ "final_model_chosen_on_dev": "E2"
+}
+start  E0_test  (GPU 0)
+start  E1_test  (GPU 1)
+  E0_test: `torch_dtype` is deprecated! Use `dtype` instead!
+  E1_test: `torch_dtype` is deprecated! Use `dtype` instead!
+  E0_test: test_indicvoices: 160/1679 clips, 8.3 min
+  E1_test: test_indicvoices: 480/1679 clips, 9.7 min
+  E0_test: test_indicvoices: 640/1679 clips, 14.4 min
+  E1_test: test_indicvoices: 1600/1679 clips, 13.6 min
+  E0_test: test_indicvoices: 960/1679 clips, 18.2 min
+  E1_test: test_indicvoices: 1600/1679 clips, 13.6 min
+  E0_test: test_indicvoices: 1440/1679 clips, 23.7 min
+  E1_test: test_kathbath: 888/1000 clips, 24.6 min
+done   E1_test  in 27.7 min
+start  E2_test  (GPU 1)
+  E0_test: test_kathbath: 568/1000 clips, 29.5 min
+  E2_test: test_indicvoices: 160/1679 clips, 1.4 min
+  E0_test: test_fleurs: 208/417 clips, 34.6 min
+  E2_test: test_indicvoices: 1440/1679 clips, 7.0 min
+done   E0_test  in 36.6 min
+start  E1b_test  (GPU 0)
+  E2_test: test_fleurs: 208/417 clips, 11.9 min
+  E1b_test: test_indicvoices: 320/1679 clips, 2.8 min
+done   E2_test  in 13.1 min
+start  E2b_test  (GPU 1)
+  E1b_test: test_indicvoices: 1600/1679 clips, 7.9 min
+  E2b_test: test_indicvoices: 480/1679 clips, 3.6 min
+  E1b_test: test_fleurs: 208/417 clips, 12.6 min
+  E2b_test: test_kathbath: 408/1000 clips, 8.9 min
+done   E1b_test  in 13.8 min
+done   E2b_test  in 13.2 min
+start  R1_test  (GPU 0)
+  R1_test: test_indicvoices: 800/1679 clips, 4.4 min
+  R1_test: test_kathbath: 888/1000 clips, 9.2 min
+done   R1_test  in 12.0 min
+time so far: 3.99 h
+WER (%), lower is better
+CER (%), lower is better
+PRIMARY RESULT  WER(E1) - WER(E2) on IndicVoices natural: 18.32 points (95% interval 16.64 to 20.25): E2 better
+Biggest improvements over the unchanged model
+Biggest regressions
+Most common word swaps by E2 (reference -> prediction):
+हैं->है (149)  है->हैं (132)  के->की (62)  यह->ये (61)  वह->वो (48)  कि->की (44)  की->के (32)  यह->या (29)  पर->पे (28)  काफी->काफ़ी (25)  न->ना (24)  यहां->यहाँ (21)  यह->यहाँ (20)  कर->करके (18)  कर->के (17)  चीज़->चीज (17)  सात->साथ (16)  की->कि (16)  करके->के (16)  डान्स->डांस (16)
+No own recordings attached. A few FLEURS clips instead:
+start  export_final  (GPU 0)
+done   export_final  in 0.3 min
+start  final_dev  (GPU 0)
+done   final_dev  in 1.6 min
+E2 dev WER: adapter 33.73, merged model 33.73 | identical transcripts: 100%
+saved /kaggle/working/final_model 973 MB
+download: /kaggle/working/final_model.zip (628 MB)
+download: /kaggle/working/report_files.zip (56 MB)
+{'test': 'IndicVoices natural', 'comparison': 'E1 - E2', 'difference': 18.323057953144268, 'low': 16.637706710682956, 'high': 20.254472371492774, 'groups': 282, 'reading': 'E2 better'}
+ALL STEPS COMPLETE (full) in 4.08 h

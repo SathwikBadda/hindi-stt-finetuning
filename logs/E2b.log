@@ -1,0 +1,51 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798366721.774733    1211 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+`torch_dtype` is deprecated! Use `dtype` instead!
+trainable parameters: 3,538,944 of 245,273,856 (1.44%)
+{'loss': 2.0276, 'grad_norm': 0.9153878092765808, 'learning_rate': 0.00024, 'epoch': 0.10989010989010989}
+{'loss': 0.7707, 'grad_norm': 0.5562959909439087, 'learning_rate': 0.00049, 'epoch': 0.21978021978021978}
+{'loss': 0.6079, 'grad_norm': 0.5193581581115723, 'learning_rate': 0.00074, 'epoch': 0.32967032967032966}
+{'loss': 0.5297, 'grad_norm': 0.6673516035079956, 'learning_rate': 0.00099, 'epoch': 0.43956043956043955}
+{'loss': 0.5031, 'grad_norm': 0.647174060344696, 'learning_rate': 0.0009733333333333334, 'epoch': 0.5494505494505495}
+{'loss': 0.422, 'grad_norm': 0.6684509515762329, 'learning_rate': 0.0009455555555555556, 'epoch': 0.6593406593406593}
+{'loss': 0.368, 'grad_norm': 0.6028539538383484, 'learning_rate': 0.0009177777777777778, 'epoch': 0.7692307692307693}
+{'loss': 0.3736, 'grad_norm': 0.7375156283378601, 'learning_rate': 0.0008900000000000001, 'epoch': 0.8791208791208791}
+{'loss': 0.3523, 'grad_norm': 0.7848961353302002, 'learning_rate': 0.0008622222222222222, 'epoch': 0.989010989010989}
+{'loss': 0.291, 'grad_norm': 0.6679956316947937, 'learning_rate': 0.0008344444444444444, 'epoch': 1.0967032967032968}
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+{'eval_loss': 0.3933354318141937, 'eval_wer': 39.78246539222149, 'eval_cer': 17.894997173544375, 'eval_wer_natural': 37.11875405580792, 'eval_wer_read': 42.53181513730743, 'eval_runtime': 247.1301, 'eval_samples_per_second': 1.214, 'eval_steps_per_second': 0.154, 'epoch': 1.0967032967032968}
+{'loss': 0.2932, 'grad_norm': 0.49673065543174744, 'learning_rate': 0.0008066666666666667, 'epoch': 1.2065934065934065}
+{'loss': 0.2794, 'grad_norm': 0.5098162889480591, 'learning_rate': 0.0007788888888888889, 'epoch': 1.3164835164835165}
+{'loss': 0.2885, 'grad_norm': 0.6821377873420715, 'learning_rate': 0.000751111111111111, 'epoch': 1.4263736263736264}
+{'loss': 0.2706, 'grad_norm': 0.5761493444442749, 'learning_rate': 0.0007233333333333334, 'epoch': 1.5362637362637361}
+{'loss': 0.2758, 'grad_norm': 0.5401272773742676, 'learning_rate': 0.0006955555555555556, 'epoch': 1.646153846153846}
+{'loss': 0.2684, 'grad_norm': 0.5526809096336365, 'learning_rate': 0.0006677777777777778, 'epoch': 1.756043956043956}
+{'loss': 0.2595, 'grad_norm': 0.4734953045845032, 'learning_rate': 0.00064, 'epoch': 1.865934065934066}
+{'loss': 0.2708, 'grad_norm': 0.5461254119873047, 'learning_rate': 0.0006122222222222222, 'epoch': 1.975824175824176}
+{'loss': 0.2086, 'grad_norm': 0.32603350281715393, 'learning_rate': 0.0005844444444444444, 'epoch': 2.0835164835164837}
+{'loss': 0.182, 'grad_norm': 0.39072608947753906, 'learning_rate': 0.0005566666666666667, 'epoch': 2.1934065934065936}
+{'eval_loss': 0.3384408950805664, 'eval_wer': 35.48121292023731, 'eval_cer': 14.00862068965517, 'eval_wer_natural': 33.38741077222583, 'eval_wer_read': 37.642330877428, 'eval_runtime': 232.5115, 'eval_samples_per_second': 1.29, 'eval_steps_per_second': 0.163, 'epoch': 2.1934065934065936}
+{'loss': 0.1834, 'grad_norm': 0.5141764283180237, 'learning_rate': 0.0005288888888888889, 'epoch': 2.303296703296703}
+{'loss': 0.1854, 'grad_norm': 0.5365840792655945, 'learning_rate': 0.000501111111111111, 'epoch': 2.413186813186813}
+{'loss': 0.1805, 'grad_norm': 0.5612148642539978, 'learning_rate': 0.00047333333333333336, 'epoch': 2.523076923076923}
+{'loss': 0.1896, 'grad_norm': 0.4116915464401245, 'learning_rate': 0.00044555555555555554, 'epoch': 2.632967032967033}
+{'loss': 0.192, 'grad_norm': 0.38317984342575073, 'learning_rate': 0.0004177777777777778, 'epoch': 2.742857142857143}
+{'loss': 0.1797, 'grad_norm': 0.543308436870575, 'learning_rate': 0.00039000000000000005, 'epoch': 2.852747252747253}
+{'loss': 0.1747, 'grad_norm': 0.43987688422203064, 'learning_rate': 0.0003622222222222222, 'epoch': 2.9626373626373628}
+{'loss': 0.1478, 'grad_norm': 0.4237487018108368, 'learning_rate': 0.00033444444444444445, 'epoch': 3.0703296703296705}
+{'loss': 0.1235, 'grad_norm': 0.3655751049518585, 'learning_rate': 0.0003066666666666667, 'epoch': 3.18021978021978}
+{'loss': 0.1232, 'grad_norm': 0.3409501016139984, 'learning_rate': 0.0002788888888888889, 'epoch': 3.29010989010989}
+{'eval_loss': 0.3358512818813324, 'eval_wer': 35.21753460777851, 'eval_cer': 15.043810062182022, 'eval_wer_natural': 33.71187540558079, 'eval_wer_read': 36.771600803750836, 'eval_runtime': 239.7064, 'eval_samples_per_second': 1.252, 'eval_steps_per_second': 0.159, 'epoch': 3.29010989010989}
+{'loss': 0.1184, 'grad_norm': 0.3811098337173462, 'learning_rate': 0.00025111111111111113, 'epoch': 3.4}
+{'loss': 0.1251, 'grad_norm': 0.398234099149704, 'learning_rate': 0.00022333333333333333, 'epoch': 3.50989010989011}
+{'loss': 0.1211, 'grad_norm': 0.38643649220466614, 'learning_rate': 0.00019555555555555556, 'epoch': 3.61978021978022}
+{'loss': 0.1299, 'grad_norm': 0.4963923990726471, 'learning_rate': 0.0001677777777777778, 'epoch': 3.7296703296703297}
+{'loss': 0.1165, 'grad_norm': 0.3592914044857025, 'learning_rate': 0.00014000000000000001, 'epoch': 3.8395604395604397}
+{'loss': 0.1137, 'grad_norm': 0.4107445776462555, 'learning_rate': 0.00011222222222222223, 'epoch': 3.9494505494505496}
+{'loss': 0.1089, 'grad_norm': 0.2995593249797821, 'learning_rate': 8.444444444444444e-05, 'epoch': 4.057142857142857}
+{'loss': 0.0844, 'grad_norm': 0.29415497183799744, 'learning_rate': 5.6666666666666664e-05, 'epoch': 4.167032967032967}
+{'loss': 0.0839, 'grad_norm': 0.3058911859989166, 'learning_rate': 2.8888888888888888e-05, 'epoch': 4.276923076923077}
+{'loss': 0.0848, 'grad_norm': 0.2858944237232208, 'learning_rate': 1.111111111111111e-06, 'epoch': 4.386813186813187}
+{'eval_loss': 0.33576881885528564, 'eval_wer': 32.99274884640738, 'eval_cer': 13.270209157716224, 'eval_wer_natural': 30.953926022063595, 'eval_wer_read': 35.09711989283322, 'eval_runtime': 229.7372, 'eval_samples_per_second': 1.306, 'eval_steps_per_second': 0.165, 'epoch': 4.386813186813187}
+{'train_runtime': 3689.5918, 'train_samples_per_second': 4.337, 'train_steps_per_second': 0.271, 'train_loss': 0.29023136806488037, 'epoch': 4.386813186813187}
+finished E2b best dev WER 32.99274884640738

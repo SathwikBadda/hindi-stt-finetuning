@@ -1,0 +1,14 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1798362163.817773     859 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+`torch_dtype` is deprecated! Use `dtype` instead!
+trainable parameters: 3,538,944 of 245,273,856 (1.44%)
+{'loss': 1.4439, 'grad_norm': 0.6668713092803955, 'learning_rate': 0.0009333333333333333, 'epoch': 0.16666666666666666}
+{'loss': 0.6201, 'grad_norm': 0.5690867900848389, 'learning_rate': 0.0007481481481481482, 'epoch': 0.3333333333333333}
+{'loss': 0.5582, 'grad_norm': 0.49795934557914734, 'learning_rate': 0.000562962962962963, 'epoch': 0.5}
+{'loss': 0.4957, 'grad_norm': 0.5562591552734375, 'learning_rate': 0.00037777777777777777, 'epoch': 0.6666666666666666}
+{'loss': 0.4643, 'grad_norm': 0.4964545965194702, 'learning_rate': 0.0001925925925925926, 'epoch': 0.8333333333333334}
+{'loss': 0.4338, 'grad_norm': 0.5357044339179993, 'learning_rate': 7.4074074074074075e-06, 'epoch': 1.0}
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+{'eval_loss': 0.45143356919288635, 'eval_wer': 40.14502307185234, 'eval_cer': 16.252119841718486, 'eval_wer_natural': 43.28358208955223, 'eval_wer_read': 36.905559276624246, 'eval_runtime': 230.3491, 'eval_samples_per_second': 1.302, 'eval_steps_per_second': 0.165, 'epoch': 1.0}
+{'train_runtime': 625.9474, 'train_samples_per_second': 3.834, 'train_steps_per_second': 0.24, 'train_loss': 0.6693386268615723, 'epoch': 1.0}
+finished pilot_lr0.001 best dev WER 40.14502307185234

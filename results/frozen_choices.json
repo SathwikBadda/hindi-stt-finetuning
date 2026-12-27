@@ -1,0 +1,41 @@
+{
+ "time_utc": "2026-12-27 11:22:11",
+ "learning_rate": 0.001,
+ "plan": {
+  "model": "openai/whisper-small",
+  "steps": 1000,
+  "eval_steps": 250,
+  "pilot_lrs": [
+   0.0001,
+   0.001
+  ],
+  "pilot_steps": 150,
+  "pilot_clips_per_style": 1200,
+  "overfit_clips": 16,
+  "overfit_steps": 75,
+  "second_seed": 43,
+  "hours_limit": 11.0,
+  "bootstrap_rounds": 2000
+ },
+ "batch": {
+  "batch": 8,
+  "accumulate": 2,
+  "checkpointing": true
+ },
+ "adapters": {
+  "E1": "bf97588af5431575",
+  "E2": "9ee06b1ed91fa227",
+  "E1b": "c1b8989c56cee26f",
+  "E2b": "69672fd9571fef3d"
+ },
+ "test_clips": {
+  "train_read": "1445bfd4bca6eed5",
+  "train_natural": "938675d6d376f188",
+  "dev": "554832ec8632acda",
+  "test_indicvoices": "a821638061659737",
+  "test_kathbath": "094fe97e27b796f5",
+  "test_fleurs": "d0b7f9b46b7b7e77"
+ },
+ "primary_comparison": "WER(E1) - WER(E2) on IndicVoices natural test clips",
+ "final_model_chosen_on_dev": "E2"
+}

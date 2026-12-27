@@ -1,0 +1,302 @@
+{
+ "mode": "full",
+ "primary_result": {
+  "test": "IndicVoices natural",
+  "comparison": "E1 - E2",
+  "difference": 18.323,
+  "low": 16.638,
+  "high": 20.254,
+  "groups": 282,
+  "reading": "E2 better"
+ },
+ "metrics": [
+  {
+   "test": "FLEURS",
+   "model": "E0",
+   "clips": 417.0,
+   "WER": 79.17,
+   "CER": 46.34,
+   "sub": 47.97,
+   "del": 6.38,
+   "ins": 24.83,
+   "loops": 45.0
+  },
+  {
+   "test": "FLEURS",
+   "model": "E1",
+   "clips": 417.0,
+   "WER": 34.83,
+   "CER": 13.65,
+   "sub": 29.09,
+   "del": 1.94,
+   "ins": 3.8,
+   "loops": 0.0
+  },
+  {
+   "test": "FLEURS",
+   "model": "E1b",
+   "clips": 417.0,
+   "WER": 35.24,
+   "CER": 13.94,
+   "sub": 29.56,
+   "del": 1.82,
+   "ins": 3.86,
+   "loops": 0.0
+  },
+  {
+   "test": "FLEURS",
+   "model": "E2",
+   "clips": 417.0,
+   "WER": 34.86,
+   "CER": 14.72,
+   "sub": 28.93,
+   "del": 1.56,
+   "ins": 4.37,
+   "loops": 1.0
+  },
+  {
+   "test": "FLEURS",
+   "model": "E2b",
+   "clips": 417.0,
+   "WER": 35.51,
+   "CER": 14.64,
+   "sub": 29.29,
+   "del": 1.81,
+   "ins": 4.41,
+   "loops": 0.0
+  },
+  {
+   "test": "FLEURS",
+   "model": "R1",
+   "clips": 417.0,
+   "WER": 15.2,
+   "CER": 6.28,
+   "sub": 11.94,
+   "del": 1.75,
+   "ins": 1.52,
+   "loops": 0.0
+  },
+  {
+   "test": "IndicVoices natural",
+   "model": "E0",
+   "clips": 1500.0,
+   "WER": 199.68,
+   "CER": 145.01,
+   "sub": 61.65,
+   "del": 10.55,
+   "ins": 127.48,
+   "loops": 457.0
+  },
+  {
+   "test": "IndicVoices natural",
+   "model": "E1",
+   "clips": 1500.0,
+   "WER": 49.89,
+   "CER": 23.7,
+   "sub": 37.99,
+   "del": 7.24,
+   "ins": 4.66,
+   "loops": 5.0
+  },
+  {
+   "test": "IndicVoices natural",
+   "model": "E1b",
+   "clips": 1500.0,
+   "WER": 54.18,
+   "CER": 27.36,
+   "sub": 38.52,
+   "del": 7.49,
+   "ins": 8.17,
+   "loops": 18.0
+  },
+  {
+   "test": "IndicVoices natural",
+   "model": "E2",
+   "clips": 1500.0,
+   "WER": 31.57,
+   "CER": 14.58,
+   "sub": 24.68,
+   "del": 3.37,
+   "ins": 3.52,
+   "loops": 4.0
+  },
+  {
+   "test": "IndicVoices natural",
+   "model": "E2b",
+   "clips": 1500.0,
+   "WER": 32.2,
+   "CER": 14.49,
+   "sub": 25.08,
+   "del": 3.2,
+   "ins": 3.92,
+   "loops": 3.0
+  },
+  {
+   "test": "IndicVoices natural",
+   "model": "R1",
+   "clips": 1500.0,
+   "WER": 35.7,
+   "CER": 24.46,
+   "sub": 13.98,
+   "del": 20.24,
+   "ins": 1.48,
+   "loops": 4.0
+  },
+  {
+   "test": "IndicVoices read",
+   "model": "E0",
+   "clips": 179.0,
+   "WER": 157.28,
+   "CER": 99.79,
+   "sub": 59.04,
+   "del": 7.96,
+   "ins": 90.28,
+   "loops": 33.0
+  },
+  {
+   "test": "IndicVoices read",
+   "model": "E1",
+   "clips": 179.0,
+   "WER": 21.06,
+   "CER": 7.63,
+   "sub": 17.37,
+   "del": 1.79,
+   "ins": 1.9,
+   "loops": 0.0
+  },
+  {
+   "test": "IndicVoices read",
+   "model": "E1b",
+   "clips": 179.0,
+   "WER": 21.26,
+   "CER": 7.81,
+   "sub": 17.57,
+   "del": 1.76,
+   "ins": 1.93,
+   "loops": 0.0
+  },
+  {
+   "test": "IndicVoices read",
+   "model": "E2",
+   "clips": 179.0,
+   "WER": 35.04,
+   "CER": 13.24,
+   "sub": 29.15,
+   "del": 2.51,
+   "ins": 3.39,
+   "loops": 0.0
+  },
+  {
+   "test": "IndicVoices read",
+   "model": "E2b",
+   "clips": 179.0,
+   "WER": 35.14,
+   "CER": 13.65,
+   "sub": 29.38,
+   "del": 2.0,
+   "ins": 3.76,
+   "loops": 0.0
+  },
+  {
+   "test": "IndicVoices read",
+   "model": "R1",
+   "clips": 179.0,
+   "WER": 30.6,
+   "CER": 15.48,
+   "sub": 16.55,
+   "del": 12.66,
+   "ins": 1.39,
+   "loops": 0.0
+  },
+  {
+   "test": "Kathbath",
+   "model": "E0",
+   "clips": 1000.0,
+   "WER": 87.58,
+   "CER": 53.16,
+   "sub": 49.07,
+   "del": 4.99,
+   "ins": 33.51,
+   "loops": 59.0
+  },
+  {
+   "test": "Kathbath",
+   "model": "E1",
+   "clips": 1000.0,
+   "WER": 38.39,
+   "CER": 13.3,
+   "sub": 32.0,
+   "del": 1.9,
+   "ins": 4.49,
+   "loops": 0.0
+  },
+  {
+   "test": "Kathbath",
+   "model": "E1b",
+   "clips": 1000.0,
+   "WER": 38.65,
+   "CER": 13.44,
+   "sub": 32.16,
+   "del": 1.88,
+   "ins": 4.61,
+   "loops": 0.0
+  },
+  {
+   "test": "Kathbath",
+   "model": "E2",
+   "clips": 1000.0,
+   "WER": 38.52,
+   "CER": 13.64,
+   "sub": 31.78,
+   "del": 1.47,
+   "ins": 5.26,
+   "loops": 0.0
+  },
+  {
+   "test": "Kathbath",
+   "model": "E2b",
+   "clips": 1000.0,
+   "WER": 38.59,
+   "CER": 14.15,
+   "sub": 32.05,
+   "del": 1.63,
+   "ins": 4.9,
+   "loops": 1.0
+  },
+  {
+   "test": "Kathbath",
+   "model": "R1",
+   "clips": 1000.0,
+   "WER": 16.94,
+   "CER": 5.97,
+   "sub": 13.73,
+   "del": 1.41,
+   "ins": 1.8,
+   "loops": 0.0
+  }
+ ],
+ "learning_rate": 0.001,
+ "e0_dev": [
+  185.74,
+  128.45
+ ],
+ "hours": 4.03,
+ "gpus": [
+  "Tesla T4",
+  "Tesla T4"
+ ],
+ "versions": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "transformers": "4.57.6",
+  "peft": "0.17.1",
+  "accelerate": "1.10.1",
+  "huggingface_hub": "0.36.2",
+  "jiwer": "4.0.0",
+  "pandas": "2.3.3",
+  "pyarrow": "23.0.1",
+  "scipy": "1.16.3",
+  "soundfile": "0.14.0",
+  "numpy": "2.1.3"
+ }
+}

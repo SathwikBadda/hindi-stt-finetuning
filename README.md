@@ -80,8 +80,8 @@ The training sets share no speaker with the dev set or the IndicVoices test, and
 
 ## Try it
 ```bash
-pip install gradio torch transformers==4.57.6 peft==0.17.1 jiwer scipy soundfile
-python demo/app.py --adapter models/E2
+pip install "gradio>=5,<6" torch transformers==4.57.6 peft==0.17.1 jiwer scipy soundfile
+python demo/app.py          # record or upload Hindi audio; add --share for a public link
 ```
 
 ## Credits

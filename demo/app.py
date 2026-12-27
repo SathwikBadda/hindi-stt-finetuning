@@ -1,12 +1,14 @@
 """Side-by-side demo: unchanged Whisper Small vs our fine-tuned adapter.
 
-    pip install gradio
-    python app.py --adapter ../runs/E2/adapter          (add --share for a temporary public link)
+    pip install "gradio>=5,<6" torch transformers==4.57.6 peft==0.17.1 jiwer scipy soundfile
+    python demo/app.py                                  (add --share for a temporary public link)
 """
 import argparse, difflib, html, time
 
 import numpy as np
 import torch
+from pathlib import Path
+
 from peft import PeftModel
 
 from hindi_asr import BASE_MODEL, MAX_NEW_TOKENS, SAMPLE_RATE, load_whisper, normalize_hi, pick_device
@@ -74,12 +76,14 @@ def compare(models, audio, reference):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--adapter", required=True); p.add_argument("--base", default=BASE_MODEL); p.add_argument("--share", action="store_true")
+    p.add_argument("--adapter", default=str(Path(__file__).resolve().parent.parent / "models" / "E2")); p.add_argument("--base", default=BASE_MODEL); p.add_argument("--share", action="store_true")
     a = p.parse_args()
     import gradio as gr
     models = Models(a.base, a.adapter)
     with gr.Blocks(title="Hindi speech-to-text comparison") as app:
-        gr.Markdown("# Hindi speech-to-text: before and after fine-tuning")
+        gr.Markdown("# Hindi speech-to-text: before and after fine-tuning\n"
+                    "Record or upload up to 30 seconds of Hindi, then press **Transcribe**. "
+                    "The fine-tuned model learned from 10 hours of natural speech.")
         audio = gr.Audio(sources=["microphone", "upload"], type="numpy", label="Speak Hindi or Hinglish (up to 30 seconds)")
         reference = gr.Textbox(label="Optional: type exactly what was said, to get WER and CER")
         button = gr.Button("Transcribe", variant="primary")
@@ -89,7 +93,7 @@ def main():
         changes = gr.HTML(label="What changed")
         info = gr.Textbox(label="Details", lines=3)
         button.click(lambda x, r: compare(models, x, r), [audio, reference], [base, tuned, changes, info])
-    app.launch(share=a.share)
+    app.launch(share=a.share, inbrowser=False)
 
 
 if __name__ == "__main__":
